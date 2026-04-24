@@ -1,0 +1,25 @@
+whoami
+echo $USER
+who
+w
+last
+uname -a
+hostname
+uptime
+sudo groupadd developers
+sudo groupadd qa
+getent group developers
+getent group qa
+sudo useradd -m -g developers aman
+sudo useradd -m -g developers ritu
+sudo useradd -m -g qa karan
+sudo passwd aman
+sudo passwd ritu
+sudo passwd karan
+id aman
+id ritu
+id karan
+who
+sudo pkill -u ritu
+sudo userdel -r ritu
+id ritu
